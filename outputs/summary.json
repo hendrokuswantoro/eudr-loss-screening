@@ -1,0 +1,51 @@
+{
+  "study_area_ha": 276998.76,
+  "oil_palm_2021_ha": 61741.17,
+  "step1_all_loss_ha": 32158.53,
+  "step1_loss_in_oil_palm_ha": 20655.09,
+  "step2_loss_in_standing_tree_cover_ha": 21471.84,
+  "step2_of_which_oil_palm_ha": 17423.01,
+  "step3_outside_oil_palm_ha": 4048.83,
+  "step4_patches_ge_min_ha": 3036.1,
+  "step4_patch_count": 1889,
+  "palm_age_at_loss_median": 27.0,
+  "palm_age_at_loss_share_ge_20": 0.82,
+  "loss_by_year_ha": {
+    "2021": {
+      "oil_palm": 2577.06,
+      "other": 507.15,
+      "candidate": 148.68
+    },
+    "2022": {
+      "oil_palm": 4109.49,
+      "other": 711.72,
+      "candidate": 302.58
+    },
+    "2023": {
+      "oil_palm": 3117.51,
+      "other": 2813.31,
+      "candidate": 778.68
+    },
+    "2024": {
+      "oil_palm": 6982.56,
+      "other": 1843.2,
+      "candidate": 800.37
+    },
+    "2025": {
+      "oil_palm": 3868.47,
+      "other": 2591.91,
+      "candidate": 1005.84
+    }
+  },
+  "sensitivity_step4_ha": {
+    "canopy>=10%, patch>=0.5ha": 3624.4,
+    "canopy>=10%, patch>=1.0ha": 2789.8,
+    "canopy>=10%, patch>=5.0ha": 951.5,
+    "canopy>=30%, patch>=0.5ha": 3036.1,
+    "canopy>=30%, patch>=1.0ha": 2314.9,
+    "canopy>=30%, patch>=5.0ha": 768.4,
+    "canopy>=50%, patch>=0.5ha": 2422.0,
+    "canopy>=50%, patch>=1.0ha": 1843.3,
+    "canopy>=50%, patch>=5.0ha": 589.9
+  }
+}

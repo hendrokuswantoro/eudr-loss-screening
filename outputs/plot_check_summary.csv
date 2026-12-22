@@ -1,0 +1,5 @@
+status,plots,plot_ha,candidate_ha,oil_palm_loss_ha,other_loss_ha
+no loss detected,1720,6880,0.0,0.0,0.0
+loss outside baseline,534,2136,0.0,0.0,265.9
+likely replanting,301,1204,0.0,784.5,15.6
+verify,201,804,126.6,19.1,67.8

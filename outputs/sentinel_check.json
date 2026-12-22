@@ -1,0 +1,38 @@
+{
+  "stable standing tree cover": {
+    "pixels": 447873,
+    "clear_share": 1.0,
+    "median_dNBR": 0.0,
+    "share_drop_gt_0.1": 0.195
+  },
+  "candidate loss 2021": {
+    "pixels": 1651,
+    "clear_share": 1.0,
+    "median_dNBR": 0.005,
+    "share_drop_gt_0.1": 0.273
+  },
+  "candidate loss 2022": {
+    "pixels": 3361,
+    "clear_share": 1.0,
+    "median_dNBR": -0.113,
+    "share_drop_gt_0.1": 0.538
+  },
+  "candidate loss 2023": {
+    "pixels": 8650,
+    "clear_share": 1.0,
+    "median_dNBR": -0.128,
+    "share_drop_gt_0.1": 0.569
+  },
+  "candidate loss 2024": {
+    "pixels": 8893,
+    "clear_share": 1.0,
+    "median_dNBR": -0.164,
+    "share_drop_gt_0.1": 0.639
+  },
+  "candidate loss 2025": {
+    "pixels": 11173,
+    "clear_share": 1.0,
+    "median_dNBR": -0.251,
+    "share_drop_gt_0.1": 0.715
+  }
+}
